@@ -1,0 +1,1 @@
+{"name":"mail-otp-bridge-desktop","private":true,"type":"module","version":"0.2.0","dependencies":{"@napi-rs/keyring":"2.1.3","playwright-core":"1.66.1"}}
